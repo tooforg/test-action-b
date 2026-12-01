@@ -1,7 +1,8 @@
 name: test action b
-description: test 1109 dependency
+description: test 1109 depth2 composite
 runs:
   using: composite
   steps:
+    - uses: tooforg/test-action-c@v1
     - shell: bash
-      run: exit 1
+      run: echo MARKER_B_C2
